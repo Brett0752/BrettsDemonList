@@ -231,6 +231,9 @@ export default {
                     <p>
                         Wasureta #N/A -> #3
                     </p>
+                    <p>
+                        Fatal #N/A -> #17
+                    </p>
                 </div>
             </div>
         </main>
